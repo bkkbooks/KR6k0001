@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0001/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 彌沙塞部和醯五分律
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T22/T22n1421.xml
+    old_id: T22n1421
+hash: sha256:6b3040abd00f0286f9acc306a2efd1002f7014ffa7a1ff16d4f5edc5ee7ac4e1
